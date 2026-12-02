@@ -2,10 +2,10 @@ import { useRef, useState } from "react";
 import ReactDOM from "react-dom";
 import { streamQueryV1, ApiV1, streamQueryV2, ApiV2 } from "@vectara/stream-query-client";
 
-const CUSTOMER_ID = "1526022105";
-const API_KEY = "zqt_WvU_2ewh7ZGRwq8LdL2SV8B9RJmVGyUm1VAuOw";
-const CORPUS_NAME = "ofer-bm-moma-docs";
-const CORPUS_ID = "232";
+const CUSTOMER_ID = "<YOUR_CUSTOMER_ID>";
+const API_KEY = "<YOUR_QUERY_API_KEY>";
+const CORPUS_NAME = "<YOUR_CORPUS_NAME>";
+const CORPUS_ID = "<YOUR_CORPUS_ID>";
 
 const App = () => {
   const [question, setQuestion] = useState("what is vectara");
